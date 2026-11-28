@@ -75,4 +75,4 @@ class library :
         
 obj1= PrintedBook(101,'python','vishwajith',12)
 lib = library()
-lib.add_book(obj1)
+lib.add_book(obj2)
